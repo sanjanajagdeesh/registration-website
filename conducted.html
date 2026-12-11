@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conducted Events | EventSphere</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<div class="logo">EventSphere.</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="upcoming.html">Upcoming</a>
+<a class="active" href="conducted.html">Conducted</a>
+<a href="registration.html">Register</a>
+<a href="about.html">About</a>
+<a href="achievements.html">Achievements</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section>
+<h1 class="section-title">Conducted Events</h1>
+<p class="section-subtitle">Memories, learning experiences and campus activities.</p>
+
+<div class="grid">
+
+<div class="card event-card reveal" data-title="CODESTORM-2026" data-date="2026" data-venue="RIT Hassan" data-description="A technical event showcasing programming, innovation and teamwork among students." data-highlights="Coding activities, technical challenges and student collaboration.">
+<img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" alt="CODESTORM">
+<div class="card-content"><h3>CODESTORM-2026</h3><p>Technical event and programming activities.</p><button class="btn">View Memories</button></div>
+</div>
+
+<div class="card event-card reveal" data-title="Web Development Workshop" data-date="2026" data-venue="RIT Hassan" data-description="A practical learning session introducing website development concepts." data-highlights="HTML, CSS, website structure and hands-on learning.">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Web workshop">
+<div class="card-content"><h3>Web Development Workshop</h3><p>Practical web development learning.</p><button class="btn">View Memories</button></div>
+</div>
+
+<div class="card event-card reveal" data-title="Python Programming" data-date="2026" data-venue="RIT Hassan" data-description="A programming learning activity focused on Python fundamentals." data-highlights="Programming concepts and practical exercises.">
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=800&q=80" alt="Python">
+<div class="card-content"><h3>Python Programming</h3><p>Programming and practical exercises.</p><button class="btn">View Memories</button></div>
+</div>
+
+<div class="card event-card reveal" data-title="Project Exhibition 2026" data-date="2026" data-venue="RIT Hassan" data-description="A platform for students to present their projects and demonstrate their technical knowledge." data-highlights="Project displays, demonstrations and presentations.">
+<img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80" alt="Project exhibition">
+<div class="card-content"><h3>Project Exhibition 2026</h3><p>Student innovation and project displays.</p><button class="btn">View Memories</button></div>
+</div>
+
+<div class="card event-card reveal" data-title="Cultural Fest" data-date="2026" data-venue="RIT Hassan" data-description="A celebration of student creativity, artistic expression and cultural activities." data-highlights="Music, dance and cultural performances.">
+<img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=80" alt="Cultural fest">
+<div class="card-content"><h3>Cultural Fest</h3><p>Celebrating student talent.</p><button class="btn">View Memories</button></div>
+</div>
+
+<div class="card event-card reveal" data-title="Technical Quiz 2026" data-date="2026" data-venue="RIT Hassan" data-description="A quiz activity encouraging technical knowledge and collaborative learning." data-highlights="Technical questions and knowledge sharing.">
+<img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80" alt="Technical quiz">
+<div class="card-content"><h3>Technical Quiz 2026</h3><p>Testing technical knowledge.</p><button class="btn">View Memories</button></div>
+</div>
+
+</div>
+</section>
+
+<div class="modal" id="eventModal">
+<div class="modal-content">
+<span class="close" onclick="closeModal()">×</span>
+<h2 id="modalTitle"></h2>
+<p><b>Year:</b> <span id="modalDate"></span></p>
+<p><b>Venue:</b> <span id="modalVenue"></span></p>
+<p id="modalDescription"></p>
+<p><b>Highlights:</b> <span id="modalHighlights"></span></p>
+</div>
+</div>
+
+<footer>EventSphere | RIT Hassan</footer>
+<script src="script.js"></script>
+</body>
+</html>

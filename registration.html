@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration | EventSphere</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<div class="logo">EventSphere.</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="upcoming.html">Upcoming</a>
+<a href="conducted.html">Conducted</a>
+<a class="active" href="registration.html">Register</a>
+<a href="about.html">About</a>
+<a href="achievements.html">Achievements</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section>
+<h1 class="section-title">Event Registration</h1>
+<p class="section-subtitle">Complete the form to register for an event.</p>
+
+<form id="registrationForm">
+
+<label>Student Name</label>
+<input type="text" required placeholder="Enter your full name">
+
+<label>USN</label>
+<input type="text" required placeholder="Enter your USN">
+
+<label>Email Address</label>
+<input type="email" required placeholder="Enter your email">
+
+<label>Phone Number</label>
+<input type="tel" required pattern="[0-9]{10}" placeholder="10 digit mobile number">
+
+<label>College</label>
+<input type="text" value="RIT Hassan" required>
+
+<label>Department</label>
+<select required>
+<option value="">Select Department</option>
+<option>CSE</option>
+<option>ECE</option>
+<option>EEE</option>
+<option>ISE</option>
+<option>Mechanical</option>
+<option>Civil</option>
+</select>
+
+<label>Semester</label>
+<select required>
+<option value="">Select Semester</option>
+<option>1st Semester</option>
+<option>2nd Semester</option>
+<option>3rd Semester</option>
+<option>4th Semester</option>
+<option>5th Semester</option>
+<option>6th Semester</option>
+<option>7th Semester</option>
+<option>8th Semester</option>
+</select>
+
+
+<label>Select Event or Workshop</label>
+
+<select id="selectedEvent" required>
+
+<option value="">Choose an Event</option>
+
+<option>CodeSprint</option>
+<option>Artificial Intelligence Workshop</option>
+<option>Python Programming Workshop</option>
+<option>Hackathon 2027</option>
+<option>WebTech Fest</option>
+<option>Web Development Workshop</option>
+<option>TechQuiz</option>
+<option>UI and UX Design Workshop</option>
+<option>Cultural Fiesta</option>
+<option>Project Expo</option>
+
+</select>
+
+
+<label>Participation Type</label>
+<select required>
+<option value="">Choose participation</option>
+<option>Individual</option>
+<option>Team</option>
+</select>
+
+<label>Team Name (Optional)</label>
+<input type="text" placeholder="Enter team name">
+
+<label>Additional Message</label>
+<textarea placeholder="Enter additional information"></textarea>
+
+<button class="btn" type="submit">Submit Registration</button>
+
+</form>
+</section>
+
+<footer>EventSphere | RIT Hassan</footer>
+<script src="script.js"></script>
+</body>
+</html>
